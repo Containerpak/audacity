@@ -4,7 +4,7 @@
   "name": "Audacity",
   "description": "Record and edit audio with effects, plugins and multitrack tools.",
   "version": "3.7.7",
-  "image": "ghcr.io/containerpak/audacity@sha256:292265af71d49f8e1b877110b09b44334390f6b3f4d1548823b89650dd71add5",
+  "image": "ghcr.io/containerpak/audacity@sha256:3d2f0678054fc9d78a1ef4d2f2bbf959941e9c3ada341b2c117f0f0f43294919",
   "binaries": [
     "/usr/bin/audacity"
   ],
